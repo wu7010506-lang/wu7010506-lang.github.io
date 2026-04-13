@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>思夢樂 Shimamura - 高品質、低價格的全家服飾</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#/" class="logo">思夢樂 <span>Shimamura</span></a>
+            <ul class="nav-links">
+                <li><a href="#/category/women">女裝</a></li>
+                <li><a href="#/category/men">男裝</a></li>
+                <li><a href="#/category/kids">童裝</a></li>
+                <li><a href="#/category/all">所有商品</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" onclick="alert('搜尋功能開發中')"><i class="ri-search-line"></i></button>
+                <button class="icon-btn cart-toggle-btn" onclick="toggleCart()">
+                    <i class="ri-shopping-cart-2-line"></i>
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- App SPA Content Container -->
+    <main id="app-content" class="fade-enter"></main>
+
+    <!-- Cart Drawer -->
+    <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+    <aside id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>購物車</h3>
+            <button class="close-cart-btn" onclick="toggleCart()"><i class="ri-close-line"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- 購物車項目由 JS 生成 -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <span>總計:</span>
+                <span id="cart-total" class="total-price">NT$ 0</span>
+            </div>
+            <button class="btn primary-btn w-100" onclick="alert('前往結帳頁面！ (階段 3 實作)')">前往結帳</button>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+             <div>
+                <h2 class="footer-logo">思夢樂 <span>Shimamura</span></h2>
+                <p>親民價格 • 穩定品質 • 貼近生活</p>
+             </div>
+             <div>
+                <h4>顧客服務</h4>
+                <ul>
+                    <li><a href="#">聯絡我們</a></li>
+                    <li><a href="#">常見問題</a></li>
+                    <li><a href="#">退換貨政策</a></li>
+                </ul>
+             </div>
+             <div>
+                <h4>關於我們</h4>
+                <ul>
+                    <li><a href="#">品牌故事</a></li>
+                    <li><a href="#">門市資訊</a></li>
+                    <li><a href="#">人才招募</a></li>
+                </ul>
+             </div>
+        </div>
+        <div class="container text-center mt-4">
+            <p class="copyright">© 2026 思夢樂 Shimamura 概念設計. 純前端展示用途，無商業交易功能。</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
